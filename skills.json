@@ -1,0 +1,42 @@
+[
+    {
+        "name": "ReactJS",
+        "icon": "https://img.icons8.com/color/48/react-native.png"
+    },
+    {
+        "name": "JavaScript",
+        "icon": "https://img.icons8.com/color/48/javascript.png"
+    },
+    {
+        "name": "Selenium",
+        "icon": "https://img.icons8.com/color/48/selenium-test-automation.png"
+    },
+    {
+        "name": "Postman",
+        "icon": "https://img.icons8.com/color/48/api-settings.png"
+    },
+    {
+        "name": "JIRA",
+        "icon": "https://img.icons8.com/color/48/jira.png"
+    },
+    {
+        "name": "Git",
+        "icon": "https://img.icons8.com/color/48/git.png"
+    },
+    {
+        "name": "TestRail",
+        "icon": "https://img.icons8.com/color/48/checklist.png"
+    },
+    {
+        "name": "Java",
+        "icon": "https://img.icons8.com/color/48/java-coffee-cup-logo.png"
+    },
+    {
+        "name": "TestNG",
+        "icon": "https://img.icons8.com/color/48/testing.png"
+    },
+    {
+        "name": "SQL",
+        "icon": "https://img.icons8.com/color/48/sql.png"
+    }
+]
